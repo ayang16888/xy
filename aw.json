@@ -1,5 +1,5 @@
 {
-  "spider": "https://dl.kstore.dev/download/7871/aw.jar",
+  "spider": "https://gitee.com/ayang168/ys/raw/master/aw.jar",
   "logo": "https://file.icve.com.cn/file_doc/945/35/EC508FBD046D33EC4832BB76B63B6C94.gif",
   "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
@@ -43,7 +43,7 @@
         "version": "6.0.0.1",
         "decrypt": "0"
       },
-      "jar": "https://jihulab.com/yoursmile77/TVBox/-/raw/master/Yoursmile.jar"
+      "jar": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261201/yqpZ/0X0/12011943.png"
     },
     {
       "key": "双星99",
@@ -183,14 +183,14 @@
     },
     {
       "key": "移动",
-      "name": "🌻┃移动┃影视",
+      "name": "🌻┃移动 ┃影视",
       "type": 3,
       "api": "csp_Yidong4K",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 60,
-      "jar": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261127/ndlc/0X0/11270822.png"
+      "jar": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261201/yqpZ/0X0/12011943.png"
     },
     {
       "key": "懂片",
@@ -261,21 +261,19 @@
       "jar": "https://yc.wya6.cn/pz/wyjk.php"
     },
     {
-      "key": "99",
+      "key": "半日99",
       "name": "🌻┃半日┃影视",
       "type": 3,
       "api": "csp_App99",
       "ext": {
         "host": "http://103.217.190.91:19987/app/bn",
-        "appkey": "d1f0c269eab74d93821fffc9befdbbba",
         "versionName": "3.5.8",
         "name": "半日闲",
         "package": "com.yf.lelian",
         "buildNumber": "2001",
-        "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC",
-        "danmu": "True"
+        "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
       },
-      "jar": "https://yc.wya6.cn/pz/wyjk.php"
+      "jar": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261201/yqpZ/0X0/12011943.png"
     },
     {
       "key": "YunZhenXiang",
