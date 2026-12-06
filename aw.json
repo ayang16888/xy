@@ -110,14 +110,28 @@
       "jar": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261117/MyTz/0X0/11171119.png"
     },
     {
-      "key": "咕噜",
+      "key": "Yimi",
       "name": "🌻┃咕噜┃影视",
       "type": 3,
       "api": "csp_Gulu",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261117/MyTz/0X0/11171119.png"
+      "ext": "AVATASQAVvdYexNs3U8EBgH5BneWA2mgHoRTS1qHZrxR7frE5oNVsyci6a9DURNHeqKbGIkWrsxiMY9gFi5QJBtBsMa9ZkpxhXzVg2BCpP0fIpQLCfyLZa4+nOxqN8KpWw==",
+      "group": "影视",
+      "jar": "https://yc.wya6.cn/pz/wyjk.php"
+    },
+    {
+      "key": "cy_hetun",
+      "name": "🌻┃河豚┃影视",
+      "type": 3,
+      "api": "csp_AppEy",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "Adjym4MiG1utCYDL5XySLxdTm8s7owW4iWVNk4584bCYmK0iu/EPqzr2oCvGeEvNcfHhVLahZbVpb3zGZgvlvf78stpDuB9nPc3Unhxyf3I61SvHqBY5m0/9yscslRUELIBFr7GKSg7mxxk5iP/lwysfRCkGBHWAQwy9bG8Bp47DzlIdj7k7GIarAoQqIoBZqfWso7SpZ9DmHsfNHxXx0r3EFUhSPxzZVfvNLwNruYka459Yr8ZmtwT+bZerqX85ClFvhRkZr2KpTYExSOZDYD+rogJu3eyaHWnKTrCcyxzsiwuVz4GgOyOo/BadYJShDJ0FWS0TKRlJDQPhpZqu1ZP/SwcayWvqaDr5LQsqyLCzcDl5x1wvgZzgntHpXiDqjXuMswE5JfuktHyvIwlWBX+R/8gERAjZ478bMNy5Wfeyr41Uc98ntx+mP53S9nVs7VripO+YtqsQPjBZLyl/9RSOeNZnb/UYOZZMWkgZ/n3JJptGYVQjzC9lznV7UT+KcZvF+TN69lOMz+OcMfwkJIxyhCPsVHSVYJDtcYe3UgMQ1gvUdJfiPJvXt3oi7GKy0Yepofzx6HEiNHQ7UdLnN+XvtVw/eZT2/Vo4OVExMphaNt5UtjM6R7PPEQbWcJonEkdzl34Fiyj1MeoDFLYoMwbTZoSiZVDWXBiA4N+8KTclBByIjp876/CbdaGErTntKSaCjeCB9pGjlvm62ex/M4LMy5F1v0qp5Fl1HYqEKLC2",
+      "jar": "https://yc.wya6.cn/pz/wyjk.php"
     },
     {
       "key": "橘汁",
